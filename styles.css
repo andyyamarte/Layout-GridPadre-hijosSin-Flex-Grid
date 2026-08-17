@@ -1,0 +1,139 @@
+body {
+  padding: auto;
+  max-width: 1920px;
+  height: 100vh;
+  margin: 0;
+  background-color: rgb(177, 214, 177);
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: 1fr, 1fr, 1fr, auto;
+  grid-template-areas:
+    "tarjeta1 tarjeta2 tarjeta3"
+    "tarjeta4 tarjeta5 tarjeta5"
+    "tarjeta4 tarjeta6 tarjeta7"
+    "footer footer footer";
+}
+img {
+  width: 30px;
+  width: 30px;
+  object-fit: cover;
+  display: inline-block;
+  vertical-align: middle;
+}
+h1 {
+  padding-left: 5px;
+  display: inline-block;
+  font-size: large;
+  font-weight: bold;
+}
+h4 {
+  font-size: small;
+  font-weight: 500;
+
+  margin: 0;
+}
+hr {
+  width: 100%;
+  border: none;
+  height: 1px;
+  background-color: black;
+}
+
+#uno {
+  margin: 5px;
+  padding: 20px;
+  border: red 1px solid;
+  background-color: rgb(233, 177, 205);
+  grid-area: tarjeta1;
+  & p {
+    font-size: small;
+    font-weight: 600;
+  }
+}
+
+#dos {
+  margin: 5px;
+  padding: 20px;
+  border: red 1px solid;
+  background-color: rgb(233, 177, 205);
+  grid-area: tarjeta2;
+  & p {
+    font-size: small;
+    font-weight: 600;
+  }
+}
+
+#tres {
+  margin: 5px;
+  padding: 20px;
+  border: red 1px solid;
+  background-color: rgb(233, 177, 205);
+  grid-area: tarjeta3;
+  & p {
+    font-size: small;
+    font-weight: 600;
+  }
+}
+
+#cuatro {
+  margin: 5px;
+  padding: 20px;
+  border: red 1px solid;
+  background-color: rgb(233, 177, 205);
+  grid-area: tarjeta4;
+  & p {
+    font-size: small;
+    font-weight: 600;
+  }
+}
+
+#cinco {
+  margin: 5px;
+  padding: 20px;
+  border: red 1px solid;
+  background-color: rgb(233, 177, 205);
+  grid-area: tarjeta5;
+  & p {
+    font-size: small;
+    font-weight: 600;
+  }
+}
+
+#seis {
+  margin: 5px;
+  padding: 20px;
+  border: red 1px solid;
+  background-color: rgb(233, 177, 205);
+  grid-area: tarjeta6;
+  & p {
+    font-size: small;
+    font-weight: 600;
+  }
+}
+
+#siete {
+  margin: 5px;
+  padding: 20px;
+  border: red 1px solid;
+  background-color: rgb(233, 177, 205);
+  grid-area: tarjeta7;
+  & p {
+    font-size: small;
+    font-weight: 600;
+  }
+}
+
+footer {
+  margin: 5px;
+  padding: 25px 0;
+  border: red 1px solid;
+  grid-area: footer;
+  background-color: rgb(233, 177, 205);
+  text-align: center;
+  line-height: 100px;
+
+  & h1 {
+    margin: 0;
+    padding: 0;
+  }
+}
